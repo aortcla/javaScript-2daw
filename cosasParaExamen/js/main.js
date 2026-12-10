@@ -1,3 +1,3 @@
-import { hola } from "./funciones";
+import { hola } from "./funciones.js";
 
 hola();
